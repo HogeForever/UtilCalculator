@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог автомобилей — AUTO IMPORT KZ</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("auto_import_kz_theme");
+        if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog">
+  <div id="site-header-mount"></div>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow" data-i18n="catalog.eyebrow"></span>
+        <h1 class="page-banner-title" data-i18n="catalog.title"></h1>
+        <p class="page-banner-desc" data-i18n="catalog.desc"></p>
+      </div>
+    </section>
+    <div class="tacho-rule" aria-hidden="true"></div>
+
+    <section class="section section-tight">
+      <div class="container">
+        <!-- Filters -->
+        <div class="filter-bar">
+          <div class="field">
+            <label class="field-label" for="cat-search" data-i18n="catalog.searchLabel"></label>
+            <input class="input" type="text" id="cat-search" data-i18n-placeholder="catalog.searchPh">
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="cat-brand" data-i18n="catalog.brandLabel"></label>
+            <select class="select" id="cat-brand">
+              <option value=""></option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="cat-body" data-i18n="catalog.bodyLabel"></label>
+            <select class="select" id="cat-body"></select>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="cat-engine" data-i18n="catalog.engineLabel"></label>
+            <select class="select" id="cat-engine"></select>
+          </div>
+
+          <button type="button" class="btn btn-secondary" id="cat-reset" data-i18n="catalog.resetBtn"></button>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="catalog-count"></span>
+          <span data-i18n="catalog.metaRates">EUR = 520 ₸ · МРП = 3 932 ₸</span>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Vehicle Details Modal -->
+  <div class="modal-backdrop" id="car-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-car-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="car-brand" id="modal-car-brand"></div>
+          <h2 class="panel-title" id="modal-car-title"></h2>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-media">
+        <img id="modal-car-img" class="modal-car-photo" src="img/placeholders/sedan.svg" alt="">
+      </div>
+      <div class="modal-photo-credit" id="modal-photo-credit"></div>
+      <div class="modal-body">
+        <div class="grid-2" style="gap: 12px;">
+          <div class="panel" style="padding: 12px 14px;">
+            <div class="car-spec-label" data-i18n="catalog.specVol"></div>
+            <div class="car-spec-val" id="modal-car-vol"></div>
+          </div>
+          <div class="panel" style="padding: 12px 14px;">
+            <div class="car-spec-label" data-i18n="catalog.specPower"></div>
+            <div class="car-spec-val" id="modal-car-power"></div>
+          </div>
+          <div class="panel" style="padding: 12px 14px;">
+            <div class="car-spec-label" data-i18n="catalog.engineLabel"></div>
+            <div class="car-spec-val" id="modal-car-engine"></div>
+          </div>
+          <div class="panel" style="padding: 12px 14px;">
+            <div class="car-spec-label" data-i18n="catalog.specAge"></div>
+            <div class="car-spec-val" id="modal-car-age"></div>
+          </div>
+        </div>
+
+        <div class="breakdown-list" style="padding: 0; border-top: 1px solid var(--border-subtle);">
+          <div class="breakdown-row">
+            <span class="breakdown-name" data-i18n="catalog.priceLabel"></span>
+            <span class="breakdown-val" id="modal-car-price"></span>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-name" data-i18n="calc.totalPayments"></span>
+            <span class="breakdown-val" id="modal-car-duty"></span>
+          </div>
+        </div>
+
+        <div class="disclaimer-box" data-i18n="catalog.modalNote"></div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary btn-sm" data-modal-close data-i18n="catalog.modalCloseBtn"></button>
+        <a href="calculator.html" class="btn btn-primary btn-sm" id="modal-calc-link" data-i18n="catalog.modalCalcBtn"></a>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

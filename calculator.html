@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор растаможки — AUTO IMPORT KZ</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("auto_import_kz_theme");
+        if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="calculator">
+  <div id="site-header-mount"></div>
+
+  <main class="page-main">
+    <section class="page-banner no-print">
+      <div class="container">
+        <span class="eyebrow" data-i18n="calc.eyebrow"></span>
+        <h1 class="page-banner-title" data-i18n="calc.title"></h1>
+        <p class="page-banner-desc" data-i18n="calc.desc"></p>
+      </div>
+    </section>
+    <div class="tacho-rule no-print" aria-hidden="true"></div>
+
+    <section class="section section-tight">
+      <div class="container calc-layout">
+        <!-- Input Panel -->
+        <div class="panel no-print">
+          <div class="panel-header">
+            <h2 class="panel-title" data-i18n="calc.formTitle"></h2>
+            <button type="button" class="btn btn-ghost btn-sm" id="calc-reset-btn" data-i18n="calc.resetBtn"></button>
+          </div>
+          <div class="panel-body">
+            <form id="customs-calc-form" class="form-stack" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label class="field-label" for="calc-price" data-i18n="calc.priceLabel"></label>
+                  <input class="input input-mono" type="number" id="calc-price" min="1" step="any" data-i18n-placeholder="calc.pricePh">
+                  <span class="field-error" data-i18n="calc.errPrice"></span>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="calc-currency" data-i18n="calc.currencyLabel"></label>
+                  <select class="select" id="calc-currency"></select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="calc-rate" id="calc-rate-label"></label>
+                <input class="input input-mono" type="number" id="calc-rate" min="0.01" step="0.01">
+                <span class="field-hint" data-i18n="calc.rateHint"></span>
+                <span class="field-error" data-i18n="calc.errRate"></span>
+              </div>
+
+              <div class="field">
+                <span class="field-label" data-i18n="calc.engineLabel"></span>
+                <div class="engine-grid" role="group">
+                  <button type="button" class="engine-btn is-active" data-engine="petrol">
+                    <span data-i18n="calc.engines.petrol"></span>
+                    <span class="engine-code">ICE</span>
+                  </button>
+                  <button type="button" class="engine-btn" data-engine="diesel">
+                    <span data-i18n="calc.engines.diesel"></span>
+                    <span class="engine-code">DSL</span>
+                  </button>
+                  <button type="button" class="engine-btn" data-engine="hybrid">
+                    <span data-i18n="calc.engines.hybrid"></span>
+                    <span class="engine-code">HEV</span>
+                  </button>
+                  <button type="button" class="engine-btn" data-engine="electric">
+                    <span data-i18n="calc.engines.electric"></span>
+                    <span class="engine-code">EV</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="calc-volume" data-i18n="calc.volumeLabel"></label>
+                <input class="input input-mono" type="number" id="calc-volume" min="1" step="1" data-i18n-placeholder="calc.volumePh">
+                <span class="field-hint" id="calc-volume-ev-hint" style="display: none;" data-i18n="calc.volumeEvHint"></span>
+                <span class="field-error" data-i18n="calc.errVolume"></span>
+              </div>
+
+              <div class="field" id="calc-hybrid-ice-wrap" style="display: none;">
+                <label class="field-label" for="calc-hybrid-ice" data-i18n="calc.hybridIceLabel"></label>
+                <input class="input input-mono" type="number" id="calc-hybrid-ice" min="1" step="1" data-i18n-placeholder="calc.hybridIcePh">
+                <span class="field-hint" data-i18n="calc.hybridIceHint"></span>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="calc-age" data-i18n="calc.ageLabel"></label>
+                <input class="input input-mono" type="number" id="calc-age" min="0" max="60" step="1" data-i18n-placeholder="calc.agePh">
+                <span class="field-hint" data-i18n="calc.ageHint"></span>
+                <span class="field-error" data-i18n="calc.errAge"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" data-i18n="calc.submitBtn"></button>
+
+              <div class="presets-bar">
+                <span class="presets-label" data-i18n="calc.presetsLabel"></span>
+                <div id="calc-presets-list" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Output Panel -->
+        <div class="panel" id="calc-result-panel">
+          <div class="panel-header">
+            <h2 class="panel-title" data-i18n="calc.resultTitle"></h2>
+            <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);" data-i18n="calc.mrpBadge">МРП = 3 932 ₸</span>
+          </div>
+
+          <div class="result-empty" id="calc-result-empty">
+            <div class="result-empty-title" data-i18n="calc.emptyTitle"></div>
+            <p class="result-empty-desc" data-i18n="calc.emptyDesc"></p>
+          </div>
+
+          <div id="calc-result-filled" style="display: none;">
+            <div class="result-hero">
+              <div class="result-model-banner" id="res-model-banner"></div>
+              <div class="result-total-label" data-i18n="calc.totalPayments"></div>
+              <div class="result-total-amount" id="res-total-kzt">0 KZT</div>
+              <div class="result-total-sub" id="res-total-fx"></div>
+            </div>
+
+            <div class="breakdown-list">
+              <div class="breakdown-row">
+                <div>
+                  <div class="breakdown-name" data-i18n="calc.rowDuty"></div>
+                  <div class="breakdown-sub" id="res-duty-rule"></div>
+                </div>
+                <div class="breakdown-val" id="res-duty-val"></div>
+              </div>
+
+              <div class="breakdown-row">
+                <div>
+                  <div class="breakdown-name" data-i18n="calc.rowClearance"></div>
+                  <div class="breakdown-sub" data-i18n="calc.rowClearanceSub"></div>
+                </div>
+                <div class="breakdown-val" id="res-clearance-val"></div>
+              </div>
+
+              <div class="breakdown-row">
+                <div>
+                  <div class="breakdown-name" data-i18n="calc.rowUtil"></div>
+                  <div class="breakdown-sub" id="res-util-sub"></div>
+                </div>
+                <div class="breakdown-val" id="res-util-val"></div>
+              </div>
+
+              <div class="breakdown-row">
+                <div>
+                  <div class="breakdown-name" data-i18n="calc.rowReg"></div>
+                  <div class="breakdown-sub" data-i18n="calc.rowRegSub"></div>
+                </div>
+                <div class="breakdown-val" id="res-reg-val"></div>
+              </div>
+
+              <div class="breakdown-row is-total">
+                <div class="breakdown-name" data-i18n="calc.rowTotal"></div>
+                <div class="breakdown-val" id="res-grand-total"></div>
+              </div>
+            </div>
+
+            <div class="summary-strip">
+              <div class="summary-cell">
+                <div class="summary-label" data-i18n="calc.sumCarPrice"></div>
+                <div class="summary-val" id="res-car-kzt"></div>
+                <div class="summary-sub mono" id="res-car-eur"></div>
+              </div>
+              <div class="summary-cell">
+                <div class="summary-label" data-i18n="calc.sumAgeCat"></div>
+                <div class="summary-val" id="res-age-cat" style="font-family: var(--font-sans);"></div>
+              </div>
+              <div class="summary-cell">
+                <div class="summary-label" data-i18n="calc.sumDutyShare"></div>
+                <div class="summary-val" id="res-duty-share"></div>
+                <div class="summary-sub" data-i18n="calc.sumDutyShareSub"></div>
+              </div>
+            </div>
+
+            <div class="result-footer">
+              <div class="result-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="calc-copy-btn" data-i18n="calc.copyBtn"></button>
+                <button type="button" class="btn btn-secondary btn-sm" id="calc-print-btn" data-i18n="calc.printBtn"></button>
+              </div>
+              <div class="disclaimer-box" data-i18n="calc.disclaimer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

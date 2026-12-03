@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUTO IMPORT KZ — Таможенный калькулятор авто в Казахстане</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("auto_import_kz_theme");
+        if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header-mount"></div>
+
+  <main class="page-main">
+    <!-- Full-Width Dark Automotive Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="home.eyebrow">ЕАЭС · Решение Совета ЕЭК № 107</span>
+          <h1 class="hero-title" data-i18n="home.title">Таможенный расчёт при ввозе автомобиля в Казахстан</h1>
+          <p class="hero-lead" data-i18n="home.lead"></p>
+          <div class="hero-actions">
+            <a href="calculator.html" class="btn btn-primary" data-i18n="home.ctaCalc">Открыть калькулятор</a>
+            <a href="rates.html" class="btn btn-secondary" data-i18n="home.ctaRates">Таблица ставок</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-cad-frame">
+            <div class="hero-cad-meta">
+              <span>FIG 01 // EAEU CAT. M1 ELEVATION</span>
+              <span>SCALE 1:25</span>
+            </div>
+            <svg class="hero-cad-svg" viewBox="0 0 540 190" fill="none" role="img" aria-labelledby="hero-cad-title">
+              <title id="hero-cad-title">Technical line-art profile of a passenger sedan with wheelbase and length dimension markers</title>
+              <!-- Ground & Wheel Centerlines -->
+              <line x1="20" y1="146" x2="520" y2="146" stroke="#2c2c34" stroke-width="1"/>
+              <line x1="136" y1="112" x2="136" y2="162" stroke="#2ca57d" stroke-width="1" stroke-dasharray="3 3" opacity="0.75"/>
+              <line x1="404" y1="112" x2="404" y2="162" stroke="#2ca57d" stroke-width="1" stroke-dasharray="3 3" opacity="0.75"/>
+              <!-- Dimension Lines -->
+              <line x1="56" y1="172" x2="484" y2="172" stroke="#454550" stroke-width="1"/>
+              <line x1="56" y1="166" x2="56" y2="178" stroke="#454550" stroke-width="1"/>
+              <line x1="484" y1="166" x2="484" y2="178" stroke="#454550" stroke-width="1"/>
+              <text x="270" y="168" text-anchor="middle" fill="#8c8c96" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.4">L 4 885 MM // WB 2 920 MM</text>
+              <!-- Chassis Silhouette -->
+              <path d="M 56 126 L 64 94 L 82 80 L 166 70 L 234 32 L 368 32 L 444 72 L 480 82 L 486 106 L 482 126 L 444 126 A 40 40 0 0 0 364 126 L 176 126 A 40 40 0 0 0 96 126 Z" stroke="#e4e4e0" stroke-width="1.8" stroke-linejoin="miter"/>
+              <!-- Greenhouse & Beltline -->
+              <path d="M 180 72 L 236 41 L 360 41 L 424 73 Z" stroke="#6f6f78" stroke-width="1.2"/>
+              <line x1="296" y1="41" x2="296" y2="126" stroke="#393942" stroke-width="1"/>
+              <line x1="176" y1="96" x2="364" y2="96" stroke="#393942" stroke-width="1"/>
+              <!-- Front & Rear Lighting Accent -->
+              <path d="M 65 92 L 94 88" stroke="#2ca57d" stroke-width="2" stroke-linecap="square"/>
+              <path d="M 464 88 L 482 90" stroke="#9e2a2b" stroke-width="2" stroke-linecap="square"/>
+              <!-- Wheels -->
+              <circle cx="136" cy="126" r="32" stroke="#e4e4e0" stroke-width="1.8"/>
+              <circle cx="136" cy="126" r="18" stroke="#6f6f78" stroke-width="1.2"/>
+              <circle cx="136" cy="126" r="4" stroke="#2ca57d" stroke-width="1.4"/>
+              <circle cx="404" cy="126" r="32" stroke="#e4e4e0" stroke-width="1.8"/>
+              <circle cx="404" cy="126" r="18" stroke="#6f6f78" stroke-width="1.2"/>
+              <circle cx="404" cy="126" r="4" stroke="#2ca57d" stroke-width="1.4"/>
+            </svg>
+          </div>
+
+          <aside class="metrics-panel">
+            <div class="metrics-panel-head">
+              <span data-i18n="home.metricsHead">Справочные параметры РК</span>
+              <span data-i18n="home.metricsYear">2025</span>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-cell">
+                <div class="metric-label" data-i18n="home.m1Label"></div>
+                <div class="metric-value" data-i18n="home.m1Val">3 932 ₸</div>
+                <div class="metric-note" data-i18n="home.m1Note"></div>
+              </div>
+              <div class="metric-cell">
+                <div class="metric-label" data-i18n="home.m2Label"></div>
+                <div class="metric-value" data-i18n="home.m2Val">19 660 ₸</div>
+                <div class="metric-note" data-i18n="home.m2Note"></div>
+              </div>
+              <div class="metric-cell">
+                <div class="metric-label" data-i18n="home.m3Label"></div>
+                <div class="metric-value" data-i18n="home.m3Val">5 505 ₸</div>
+                <div class="metric-note" data-i18n="home.m3Note"></div>
+              </div>
+              <div class="metric-cell">
+                <div class="metric-label" data-i18n="home.m4Label"></div>
+                <div class="metric-value" data-i18n="home.m4Val">7 валют</div>
+                <div class="metric-note" data-i18n="home.m4Note"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <div class="tacho-rule" aria-hidden="true"></div>
+
+    <!-- Multi-Page Navigation Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="home.sectionsEyebrow"></span>
+            <h2 class="section-title" data-i18n="home.sectionsTitle"></h2>
+            <p class="section-subtitle" data-i18n="home.sectionsSub"></p>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-item">
+            <span class="feature-index">01 / CALCULATOR</span>
+            <h3 class="feature-title" data-i18n="home.card1Title"></h3>
+            <p class="feature-desc" data-i18n="home.card1Desc"></p>
+            <div class="feature-foot">
+              <a href="calculator.html" class="text-link"><span data-i18n="home.card1Link"></span> →</a>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-index">02 / TARIFF TABLES</span>
+            <h3 class="feature-title" data-i18n="home.card2Title"></h3>
+            <p class="feature-desc" data-i18n="home.card2Desc"></p>
+            <div class="feature-foot">
+              <a href="rates.html" class="text-link"><span data-i18n="home.card2Link"></span> →</a>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-index">03 / CATALOG</span>
+            <h3 class="feature-title" data-i18n="home.card3Title"></h3>
+            <p class="feature-desc" data-i18n="home.card3Desc"></p>
+            <div class="feature-foot">
+              <a href="catalog.html" class="text-link"><span data-i18n="home.card3Link"></span> →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Customs Cost Is Formed -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="home.stepsEyebrow"></span>
+            <h2 class="section-title" data-i18n="home.stepsTitle"></h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <div class="panel-body">
+              <div class="feature-index" style="margin-bottom: 10px;">01 // DUTY</div>
+              <h3 class="feature-title" style="margin-bottom: 8px;" data-i18n="home.step1Title"></h3>
+              <p class="feature-desc" data-i18n="home.step1Desc"></p>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-body">
+              <div class="feature-index" style="margin-bottom: 10px;">02 // UTILIZATION</div>
+              <h3 class="feature-title" style="margin-bottom: 8px;" data-i18n="home.step2Title"></h3>
+              <p class="feature-desc" data-i18n="home.step2Desc"></p>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-body">
+              <div class="feature-index" style="margin-bottom: 10px;">03 // FEES</div>
+              <h3 class="feature-title" style="margin-bottom: 8px;" data-i18n="home.step3Title"></h3>
+              <p class="feature-desc" data-i18n="home.step3Desc"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legislation News -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="home.newsEyebrow"></span>
+            <h2 class="section-title" data-i18n="home.newsTitle"></h2>
+          </div>
+          <a href="faq.html#legislation" class="text-link"><span data-i18n="home.newsAll"></span> →</a>
+        </div>
+
+        <div class="news-list" id="home-news-list"></div>
+        <div class="disclaimer-box" style="margin-top: 20px;" data-i18n="home.newsNote"></div>
+      </div>
+    </section>
+
+    <!-- Consultation & Contacts -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow" data-i18n="home.contactEyebrow"></span>
+            <h2 class="section-title" data-i18n="home.contactTitle"></h2>
+            <p class="section-subtitle" style="margin-bottom: 28px;" data-i18n="home.contactSub"></p>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-row-label" data-i18n="home.contactPhone"></span>
+                <a class="contact-row-val mono" href="tel:+77000000000">+7 (700) 000-00-00</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label" data-i18n="home.contactWhatsapp"></span>
+                <span class="contact-row-val mono">+7 700 000 00 00</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label" data-i18n="home.contactEmail"></span>
+                <a class="contact-row-val mono" href="mailto:info@tamozhnya-kz.kz">info@tamozhnya-kz.kz</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label" data-i18n="home.contactAddress"></span>
+                <span class="contact-row-val" data-i18n="home.contactAddressVal"></span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label" data-i18n="home.contactHours"></span>
+                <span class="contact-row-val" data-i18n="home.contactHoursVal"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-body">
+              <form id="contact-form" class="form-stack" novalidate>
+                <div class="field">
+                  <label class="field-label" for="contact-name" data-i18n="home.formName"></label>
+                  <input class="input" type="text" id="contact-name" data-i18n-placeholder="home.formNamePh" required>
+                </div>
+                <div class="field">
+                  <label class="field-label" for="contact-phone" data-i18n="home.formPhone"></label>
+                  <input class="input input-mono" type="tel" id="contact-phone" data-i18n-placeholder="home.formPhonePh" required>
+                </div>
+                <div class="field">
+                  <label class="field-label" for="contact-comment" data-i18n="home.formComment"></label>
+                  <textarea class="textarea" id="contact-comment" data-i18n-placeholder="home.formCommentPh"></textarea>
+                </div>
+                <div class="field-error" id="contact-error"></div>
+                <div class="form-success" id="contact-success"></div>
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="home.formSubmit"></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
