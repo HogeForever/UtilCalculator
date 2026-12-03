@@ -1,0 +1,344 @@
+﻿[
+    {
+        "id":  "toyota-camry-25",
+        "image":  "img/cars/toyota-camry-25.jpg",
+        "photoCredit":  "Wikimedia Commons · Corsadent56709 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Toyota_XV70_Camry_in_Central,_Hong_Kong_(Front).jpg"
+    },
+    {
+        "id":  "toyota-camry-hybrid",
+        "image":  "img/cars/toyota-camry-hybrid.jpg",
+        "photoCredit":  "Wikimedia Commons · Matti Blume (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Toyota_Camry_Hybrid,_Ribnitz-Damgarten_(LRM_20200504_165212).jpg"
+    },
+    {
+        "id":  "toyota-rav4-20",
+        "image":  "img/cars/toyota-rav4-20.jpg",
+        "photoCredit":  "Wikimedia Commons · Alexander-93 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Plug-in_Hybrid_GR_Sport_IMG_9891.jpg"
+    },
+    {
+        "id":  "toyota-lc-prado-27",
+        "image":  "img/cars/toyota-lc-prado-27.jpg",
+        "photoCredit":  "Wikimedia Commons · Self-Proclaimed-Car-Enthusiast (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2013-2017_Toyota_Land_Cruiser_Prado_(front).jpg"
+    },
+    {
+        "id":  "toyota-lc300-35",
+        "image":  "img/cars/toyota-lc300-35.jpg",
+        "photoCredit":  "Wikimedia Commons · Авто Плюс Новости (CC BY 3.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_(Russia)_front_view.jpg"
+    },
+    {
+        "id":  "toyota-corolla-18h",
+        "image":  "img/cars/toyota-corolla-18h.jpg",
+        "photoCredit":  "Wikimedia Commons · LuvsMG481 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Toyota_Corolla_Ascent_Sport_Hybrid_front.jpg"
+    },
+    {
+        "id":  "toyota-hilux-28d",
+        "image":  "img/cars/toyota-hilux-28d.jpg",
+        "photoCredit":  "Wikimedia Commons · Ethan Llamas (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Toyota_Hilux_E_(front_left_side_view).jpg"
+    },
+    {
+        "id":  "toyota-alphard-25h",
+        "image":  "img/cars/toyota-alphard-25h.jpg",
+        "photoCredit":  "Wikimedia Commons · Dinkun Chen (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:TOYOTA_ALPHARD_HYBRID_(AH30)_China_(front).jpg"
+    },
+    {
+        "id":  "lexus-es250",
+        "image":  "img/cars/lexus-es250.jpg",
+        "photoCredit":  "Wikimedia Commons · 玄史生 (CC0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Lexus_ES_(XZ10)_BGV-8966_on_Xinsheng_South_Road_20200809.jpg"
+    },
+    {
+        "id":  "lexus-rx350",
+        "image":  "img/cars/lexus-rx350.jpg",
+        "photoCredit":  "Wikimedia Commons · Ethan Llamas (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2018_Lexus_RX_350_F_Sport_in_Sonic_Titanium,_front_left.jpg"
+    },
+    {
+        "id":  "lexus-nx350h",
+        "image":  "img/cars/lexus-nx350h.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_F_SPORT_2WD_(6AA-AAZH20-AWXLB(F))_front.jpg"
+    },
+    {
+        "id":  "lexus-lx600",
+        "image":  "img/cars/lexus-lx600.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles from Port Chester, New York (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Lexus_LX_600_(2024)_(53626699069).jpg"
+    },
+    {
+        "id":  "hyundai-elantra-16",
+        "image":  "img/cars/hyundai-elantra-16.jpg",
+        "photoCredit":  "Wikimedia Commons · User 3204 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Beijing-Hyundai_Elantra_(front).jpg"
+    },
+    {
+        "id":  "hyundai-sonata-20",
+        "image":  "img/cars/hyundai-sonata-20.jpg",
+        "photoCredit":  "Wikimedia Commons · Mr.choppers (CC BY-SA 3.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Sonata_SEL_(Quartz_White),_front_right.jpg"
+    },
+    {
+        "id":  "hyundai-tucson-20",
+        "image":  "img/cars/hyundai-tucson-20.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Tucson_XRT_(United_States)_front_view.jpg"
+    },
+    {
+        "id":  "hyundai-santafe-22d",
+        "image":  "img/cars/hyundai-santafe-22d.jpg",
+        "photoCredit":  "Wikimedia Commons · Kevauto (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Santa_Fe_(facelift),_front_4.23.22.jpg"
+    },
+    {
+        "id":  "hyundai-palisade-22d",
+        "image":  "img/cars/hyundai-palisade-22d.jpg",
+        "photoCredit":  "Wikimedia Commons · Benespit (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_in_white,_front_left.jpg"
+    },
+    {
+        "id":  "hyundai-staria-22d",
+        "image":  "img/cars/hyundai-staria-22d.jpg",
+        "photoCredit":  "Wikimedia Commons · LuvsMG481 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Staria_Plus_2.2_Turbo_Diesel_front.jpg"
+    },
+    {
+        "id":  "kia-k5-20",
+        "image":  "img/cars/kia-k5-20.jpg",
+        "photoCredit":  "Wikimedia Commons · Throwawayacc222 (CC0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Kia_K5_white_front.jpg"
+    },
+    {
+        "id":  "kia-sportage-20",
+        "image":  "img/cars/kia-sportage-20.jpg",
+        "photoCredit":  "Wikimedia Commons · Benespit (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2023_Kia_Sportage_(NQ5)_in_White,_front_left.jpg"
+    },
+    {
+        "id":  "kia-sorento-22d",
+        "image":  "img/cars/kia-sorento-22d.jpg",
+        "photoCredit":  "Wikimedia Commons · Deathpallie325 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_front_view.jpg"
+    },
+    {
+        "id":  "kia-carnival-22d",
+        "image":  "img/cars/kia-carnival-22d.jpg",
+        "photoCredit":  "Wikimedia Commons · Ki hoon (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:20201013_Kia_Carnival_Front_Side.jpg"
+    },
+    {
+        "id":  "bmw-320i",
+        "image":  "img/cars/bmw-320i.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:BMW_320i_M_Sport_(G20)_front.jpg"
+    },
+    {
+        "id":  "bmw-520d",
+        "image":  "img/cars/bmw-520d.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles from Port Chester, New York (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2020)_(53327095400).jpg"
+    },
+    {
+        "id":  "bmw-x5-30d",
+        "image":  "img/cars/bmw-x5-30d.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:BMW_X5_M_Competition_(G05)_front.jpg"
+    },
+    {
+        "id":  "bmw-m5-f90",
+        "image":  "img/cars/bmw-m5-f90.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_(F90)_front.jpg"
+    },
+    {
+        "id":  "mb-e200",
+        "image":  "img/cars/mb-e200.jpg",
+        "photoCredit":  "Wikimedia Commons · LuvsMG481 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Mercedes-Benz_E_200_front.jpg"
+    },
+    {
+        "id":  "mb-gle350d",
+        "image":  "img/cars/mb-gle350d.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles from Port Chester, New York (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE-Klasse_(V167)_GLE_300_d_4MATIC_(2021)_(53327035420).jpg"
+    },
+    {
+        "id":  "mb-g63",
+        "image":  "img/cars/mb-g63.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G_63_AMG_6%C3%976_(W463)_front.JPG"
+    },
+    {
+        "id":  "audi-a6-40",
+        "image":  "img/cars/audi-a6-40.jpg",
+        "photoCredit":  "Wikimedia Commons · Aciarium (CC BY 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:DSC06243_Audi_A6,_Bundespolizei_%C3%96sterreich,_Front_Left,_2023-10.jpg"
+    },
+    {
+        "id":  "audi-q7-45tdi",
+        "image":  "img/cars/audi-q7-45tdi.jpg",
+        "photoCredit":  "Wikimedia Commons · Kevauto (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Audi_Q7_(facelift),_front_10.15.20.jpg"
+    },
+    {
+        "id":  "audi-a4-avant",
+        "image":  "img/cars/audi-a4-avant.jpg",
+        "photoCredit":  "Wikimedia Commons · Acgskup (CC BY 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_front_buttons.jpg"
+    },
+    {
+        "id":  "porsche-cayenne",
+        "image":  "img/cars/porsche-cayenne.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_GTS_(PO536)_front.jpg"
+    },
+    {
+        "id":  "porsche-911",
+        "image":  "img/cars/porsche-911.jpg",
+        "photoCredit":  "Wikimedia Commons · Vauxford (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Porsche_911_Carrera_S_Automatic_Convertible_3.0_Front.jpg"
+    },
+    {
+        "id":  "tesla-model3",
+        "image":  "img/cars/tesla-model3.jpg",
+        "photoCredit":  "Wikimedia Commons · Alexander-93 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_IMG_9488_(cropped).jpg"
+    },
+    {
+        "id":  "tesla-modely",
+        "image":  "img/cars/tesla-modely.jpg",
+        "photoCredit":  "Wikimedia Commons · Dllu (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Standard_front_view_dllu.jpg"
+    },
+    {
+        "id":  "byd-song-plus",
+        "image":  "img/cars/byd-song-plus.jpg",
+        "photoCredit":  "Wikimedia Commons · Kevauto (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2023_BYD_Song_Plus_EV,_front_8.17.23.jpg"
+    },
+    {
+        "id":  "byd-han-ev",
+        "image":  "img/cars/byd-han-ev.jpg",
+        "photoCredit":  "Wikimedia Commons · bfishadow (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:BYD_Han_EV_front_quarter.jpg"
+    },
+    {
+        "id":  "zeekr-001",
+        "image":  "img/cars/zeekr-001.jpg",
+        "photoCredit":  "Wikimedia Commons · Matti Blume (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Mobileye_Zeekr_001,_IAA_Summit_2023,_Munich_(P1120233-RR).jpg"
+    },
+    {
+        "id":  "zeekr-009",
+        "image":  "img/cars/zeekr-009.jpg",
+        "photoCredit":  "Wikimedia Commons · michel (CC BY 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Zeekr_009_purple_front.jpg"
+    },
+    {
+        "id":  "liauto-l7",
+        "image":  "img/cars/liauto-l7.jpg",
+        "photoCredit":  "Wikimedia Commons · JustAnotherCarDesigner (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Li_Auto_L7_005.jpg"
+    },
+    {
+        "id":  "liauto-l9",
+        "image":  "img/cars/liauto-l9.jpg",
+        "photoCredit":  "Wikimedia Commons · Matti Blume (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Li_L9,_Almaty_(P1180247).jpg"
+    },
+    {
+        "id":  "geely-monjaro",
+        "image":  "img/cars/geely-monjaro.jpg",
+        "photoCredit":  "Wikimedia Commons · User 3204 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Geely_Xingyue_L_(front).jpg"
+    },
+    {
+        "id":  "chery-tiggo8",
+        "image":  "img/cars/chery-tiggo8.jpg",
+        "photoCredit":  "Wikimedia Commons · Anhuicarspotter (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_8_Pro,_front_20221028.jpg"
+    },
+    {
+        "id":  "haval-dargo",
+        "image":  "img/cars/haval-dargo.jpg",
+        "photoCredit":  "Wikimedia Commons · Throwawayacc222 (CC0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2025_Haval_Dargo_Premium_4WD_black_front.jpg"
+    },
+    {
+        "id":  "honda-crv-15",
+        "image":  "img/cars/honda-crv-15.jpg",
+        "photoCredit":  "Wikimedia Commons · Dinkun Chen (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:HONDA_CR-V_PHEV_FIFTH_GENERATION_China.jpg"
+    },
+    {
+        "id":  "nissan-xtrail",
+        "image":  "img/cars/nissan-xtrail.jpg",
+        "photoCredit":  "Wikimedia Commons · Tokumeigakarinoaoshima (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Nissan_X-TRAIL_20X_(DBA-T32)_front.jpg"
+    },
+    {
+        "id":  "mazda-cx5",
+        "image":  "img/cars/mazda-cx5.jpg",
+        "photoCredit":  "Wikimedia Commons · ShangTW (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2022_Mazda_CX-5_2.0_front.jpg"
+    },
+    {
+        "id":  "subaru-outback",
+        "image":  "img/cars/subaru-outback.jpg",
+        "photoCredit":  "Wikimedia Commons · Kevauto (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2020_Subaru_Outback_AWD,_front.jpg"
+    },
+    {
+        "id":  "mitsubishi-outlander",
+        "image":  "img/cars/mitsubishi-outlander.jpg",
+        "photoCredit":  "Wikimedia Commons · 先従隗始 (CC0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Mitsubishi_5LA-GN0W_Outlander_P_(HASEPRO_MIRABEAU_GN%E7%B3%BB_%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%83%B3%E3%83%80%E3%83%BC_PHEV)_(Ent_No.11901)_(24021012280).jpg"
+    },
+    {
+        "id":  "vw-golf-14",
+        "image":  "img/cars/vw-golf-14.jpg",
+        "photoCredit":  "Wikimedia Commons · Alexander-93 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_R_333_Limited_Edition_IMG_9486.jpg"
+    },
+    {
+        "id":  "ford-f150",
+        "image":  "img/cars/ford-f150.jpg",
+        "photoCredit":  "Wikimedia Commons · Deathpallie325 (CC BY 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2024_Ford_F-150_Lariat_front_view.jpg"
+    },
+    {
+        "id":  "chevrolet-malibu",
+        "image":  "img/cars/chevrolet-malibu.jpg",
+        "photoCredit":  "Wikimedia Commons · Kevauto (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Malibu_(facelift)_LT,_front_10.19.19.jpg"
+    },
+    {
+        "id":  "genesis-gv80",
+        "image":  "img/cars/genesis-gv80.jpg",
+        "photoCredit":  "Wikimedia Commons · CChanSonichu (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:2021_Genesis_GV80_(front).jpg"
+    },
+    {
+        "id":  "landrover-rr",
+        "image":  "img/cars/landrover-rr.jpg",
+        "photoCredit":  "Wikimedia Commons · Aos.1905 (CC BY-SA 4.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_(L460)_(front_three-quarter_view)_at_Grand_Green_Osaka.jpg"
+    },
+    {
+        "id":  "cadillac-escalade",
+        "image":  "img/cars/cadillac-escalade.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles from Port Chester, New York (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Cadillac_Escalade_Sport_Platinum_(2022)_(53490052764).jpg"
+    },
+    {
+        "id":  "infiniti-qx60",
+        "image":  "img/cars/infiniti-qx60.jpg",
+        "photoCredit":  "Wikimedia Commons · Charles from Port Chester, New York (CC BY 2.0)",
+        "photoUrl":  "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_AWD_(2024)_(53627036723).jpg"
+    }
+]
