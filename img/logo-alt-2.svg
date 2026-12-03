@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 40" fill="none">
+  <g transform="translate(4, 4)">
+    <rect x="2" y="2" width="28" height="28" rx="1" stroke="currentColor" stroke-width="2"/>
+    <path d="M 7.5 29.5 L 13.5 9.5 M 24.5 29.5 L 18.5 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+    <path d="M 4 17.5 H 28" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+    <path d="M 16 4 V 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+  </g>
+  <line x1="46" y1="7" x2="46" y2="33" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+  <text x="58" y="20.5" fill="currentColor" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="2.4">AUTO IMPORT KZ</text>
+  <text x="58" y="31.5" fill="currentColor" font-family="IBM Plex Mono, monospace" font-weight="500" font-size="8.5" letter-spacing="1.4" opacity="0.65">ALT 02 // CHECKPOINT</text>
+</svg>
